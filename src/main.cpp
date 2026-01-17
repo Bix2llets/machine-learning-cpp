@@ -10,4 +10,5 @@ int main(int argc, char **argv) {
       std::cout << c[i][j] << " ";
   std::cout << "hello world!" << std::endl;
   return 0;
+  return 0;
 }
